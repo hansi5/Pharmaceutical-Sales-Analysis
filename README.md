@@ -1,4 +1,4 @@
-# Pharmacy Sales Analysis Dashboard  
+# Pharmaceutical Sales Analysis Dashboard  
 
 ## Project Overview  
 This project focuses on analyzing pharmacy sales data to uncover insights into product performance, sales distribution across states and head offices, and overall business trends.
